@@ -16,7 +16,28 @@ for the ALX Travel App.
 - Review
 
 ## Seeder
-Run the following command to populate the database with sample listings:
 
-```bash
 python manage.py seed
+# ALX Travel App – Chapa Payment Integration
+
+## Overview
+This project integrates the Chapa payment gateway to handle booking payments.
+
+## Features
+- Payment initiation via Chapa API
+- Payment verification
+- Payment status tracking
+- Secure API key handling
+
+## Payment Status Flow
+- Pending → Completed / Failed
+
+## API Endpoints
+- POST /api/payment/initiate/
+- GET /api/payment/verify/
+
+## Tech Stack
+- Django
+- Django REST Framework
+- Chapa API
+- Celery
